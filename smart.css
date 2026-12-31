@@ -1,0 +1,143 @@
+.smartlink{background:#f1eeff;color:#6041d7;border-radius:10px;font-weight:600;padding:9px 13px}
+.smartlink.paired{color:#087752;background:#dcf9ed}
+
+dialog.smart{width:min(840px,95vw);padding:22px;max-height:93vh;max-height:93dvh;overflow-y:auto;overscroll-behavior:contain}
+.smart .dialoghead{margin-bottom:15px}
+.smart .dialoghead h2{display:flex;align-items:center;gap:7px;font-size:20px}
+.smart .Bluetooth{color:var(--purple)}
+.smart .dialogbody{padding:0}
+.bleline,#bleTools,.bleactions,.bleprompt,.bleaverages,#bleMode,.devices{display:flex;align-items:center;gap:10px}
+#bleConnection{padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:16px}
+.bledevice{flex:1;min-width:0;overflow-wrap:anywhere}
+.smart small{color:#68708a;display:block;line-height:1.5}
+.bledevice small{margin-top:3px}
+.bledot{height:9px;width:9px;background:#a9afc2;border-radius:50%}
+.bledot.lit{background:#0bb880;box-shadow:0 0 0 4px #d8faec}
+.blegrid{display:grid;grid-template-columns:1fr 1.1fr;gap:22px}
+.blegrid>div{min-width:0}
+.bleview{background:linear-gradient(140deg,#f6f6ff,#edf0fb);border-radius:16px;padding:9px 15px 13px}
+.bleview .bleline{justify-content:space-between}
+.bleview button{color:#69688a;font-size:12px;min-height:30px}
+#bleCanvas{display:block;touch-action:none;width:100%;height:226px;cursor:grab}
+#bleCanvas:active{cursor:grabbing}
+.bledata{font-variant-numeric:tabular-nums}
+.bledata strong{font-size:30px;letter-spacing:-.6px}
+.bledata b{width:65px;font-size:13px;color:#59637e;text-align:right}
+#bleLast{text-align:left;color:var(--purple);font-size:23px}
+#bleHistory{font:bold 15px/1.65 Consolas,monospace;min-height:30px;margin:6px 0;text-align:center;overflow-wrap:anywhere;color:#545978}
+#bleTools{justify-content:center}
+#bleTools button,.smart .light,.devices button,#bleKeys button,.smart .purple{font-weight:600;color:var(--purple);background:var(--wash);padding:9px 13px;min-height:40px;border-radius:10px}
+.smart .purple,.smart .purple:hover{background:var(--purple);color:white}
+.smart .purple:hover{background:#5d3bda}
+.devices{flex-wrap:wrap}
+.devices button{margin-top:8px;max-width:100%;overflow-wrap:anywhere}
+#bleKeys:not([hidden]){display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-bottom:7px}
+#bleKeys button{padding:4px;color:#3c4363;background:#f1f3fb}
+#bleMode{padding:4px;background:#f2f3f9;border-radius:12px;gap:4px;margin-bottom:14px}
+#bleMode button{flex:1;height:37px;font-weight:600;color:#70768b;border-radius:9px}
+#bleMode .on{color:var(--purple);background:white;box-shadow:0 1px 4px #13124414}
+#bleCoach>b{display:block;font-size:16px;overflow-wrap:anywhere}
+.blealg{position:relative;color:#545777;word-spacing:3px;font:600 16px/1.85 Consolas,monospace;max-height:94px;overflow:auto;margin-top:7px}
+.blealg span{border-radius:5px;display:inline-block;padding:0 4px}
+.blealg .next{color:white;background:var(--purple)}
+.blealg .pass{color:#09865d;background:#ebfaf3}
+.bleprompt{margin-top:12px;padding:12px;background:#f5f4ff;color:#493999;line-height:1.7;border-radius:12px}
+.bleprompt strong{font-size:27px;white-space:nowrap;min-width:44px;text-align:center}
+.bleprompt.mistake{color:#a14118;background:#fff2e9}
+.blenote{color:#14735d;line-height:1.6;margin-top:7px}
+.bleactions{margin-top:12px}
+.bleactions button,.bleaverages>div{flex:1}
+.bleaverages{text-align:center;border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-variant-numeric:tabular-nums}
+.bleaverages b{font-size:17px;line-height:1.7}
+.smart details{border-top:1px solid var(--line);margin-top:17px;padding-top:14px;color:#676f8b;font-size:13px}
+@media(min-width:1001px) and (max-width:1240px){.headright .fire{display:none}}
+@media(max-width:700px){
+ dialog.smart{padding:14px;max-width:100vw;width:100vw;max-height:98vh;max-height:98dvh;border-radius:16px}
+ .smart .dialoghead{margin-bottom:8px}
+ .blegrid{grid-template-columns:1fr;gap:10px}
+ #bleConnection{padding:9px;margin-bottom:9px}
+ #bleCanvas{height:clamp(130px,22vh,205px)}
+ .bleview{padding:4px 12px 6px}
+ #bleHistory{margin:4px 0;min-height:21px;font-size:13px}
+ .bledata strong{font-size:25px}
+ #bleMode,.bleprompt,.bleaverages,.bleactions,.blealg{margin:7px 0}
+ .bleprompt{padding:9px}
+ .blealg{font-size:14px;max-height:78px}
+ .bleaverages{padding-top:8px}
+ .smart .dialoghead h2{font-size:18px}
+ .smart .ib{height:36px;width:36px}
+ #bleKeys button{min-height:36px}
+ .bleactive #bleTools,.bleactive #bleMode,.bleactive #bleConnection,.bleactive #bleCoach>b{display:none}
+ .bleactive .blegrid{gap:0}
+ .bleactive #bleCanvas{height:clamp(112px,22vh,184px)}
+ .bleactive .blealg{max-height:54px}
+ .bleactive .bleprompt small{font-size:12px}
+}
+@media(max-width:595px){.headright .fire{display:none}.headright{gap:9px}.smartlink{font-size:13px;padding:10px}}
+@media(max-width:365px){.smartlink span{display:none}}
+
+#bleMode[hidden]{display:none}
+.bleentry{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:15px;line-height:1.2;font-weight:600;white-space:nowrap;padding:0 15px;min-height:44px;background:#6444e9;color:white;border-radius:11px;box-shadow:0 3px 8px #5337be16}
+.bleentry:hover:not(:disabled){background:#5031d2;color:white}
+.cubeonline .bleentry{background:#087b60}
+.cubeonline .bleentry:hover:not(:disabled){background:#04634c}
+.player>.bleentry{width:100%;margin:1px 0 13px}
+.blepair{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+.blepair button{padding:0 6px;min-height:44px;margin:0;width:100%}
+.blepair .primary{color:#573ace;background:#eeeaff}
+.blepair .primary:hover:not(:disabled){color:#4a31b8;background:#e1dbff}
+.question .blepair{margin:0 0 12px}
+.bleclock{display:flex;align-items:center;justify-self:end;gap:12px}
+.bleclock .trule{min-height:40px}
+.bleclock .bleentry{font-size:14px;min-height:41px}
+.smart .bleactions button{padding:9px 6px}
+#bleTools:empty{display:none}
+@media(max-width:1060px){.bleclock .trule span{display:none}.bleclock .trule{min-width:30px}.bleclock{gap:5px}}
+@media(max-width:460px){.bleclock .bleentry{font-size:13px;padding:0 10px}.blepair button{font-size:14px}.player>.bleentry{margin:4px 0 10px}}
+@media(min-width:351px) and (max-width:365px){.smartlink span{display:inline}.headright{gap:5px}.smartlink{gap:4px;padding:10px 6px}}
+@media(max-width:355px){.blepair button{gap:4px;font-size:13px}.smart .bleactions{gap:4px}.smart .bleactions button{font-size:13px}}
+@media(orientation:landscape) and (max-height:500px) and (min-width:540px) and (max-width:760px){.bleclock .bleentry{padding:0 7px;gap:3px;min-height:35px;font-size:13px}.bleclock{gap:0}.bleclock .trule{min-width:25px}}
+@media(orientation:landscape) and (max-height:500px) and (min-width:540px) and (max-width:810px){
+ body.timer .smartlink span{display:none}
+ body.timer .smartlink{padding:7px}
+ body.timer .headright{gap:5px}
+}
+#bleSteps:not([hidden]){display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 15px;font-size:13px;font-weight:600;color:#7a8197}
+#bleSteps span{display:flex;align-items:center;gap:7px;white-space:nowrap}
+#bleSteps span+span:before{content:"";width:clamp(18px,6vw,60px);height:1px;background:#d9ddeb;margin-right:7px}
+#bleSteps i{display:grid;place-items:center;background:#f0f2f8;border-radius:50%;width:23px;height:23px;font-style:normal;font-size:12px}
+#bleSteps .now{color:#5b39d8}
+#bleSteps .now i{color:white;background:var(--purple)}
+#bleSteps .past{color:#068060}
+#bleSteps .past i{background:#dff8ee}
+.bletrack{height:5px;background:#e9ebf5;margin:10px 2px 0;border-radius:6px;overflow:hidden}
+#bleBar{height:100%;background:#7554ed;border-radius:6px}
+#bleSteps[data-stage=inspect]+.blegrid #bleBar{background:#0baa7b}
+#bleTime.inspecting{color:#087355;font-size:39px}
+#bleTime.urgent{color:#c44418}
+.bleprompt.observing{background:#e4faf0;color:#066b52;font-size:15px;font-weight:600}
+.inspectFirst{margin-top:12px;color:#5f6684}
+.inspectFirst b{font-size:21px;color:var(--purple);margin-left:5px}
+#bleAutoRow:not([hidden]){display:flex;align-items:center;justify-content:flex-start;gap:7px;font-size:13px;color:#58607a;margin:10px 0 0;min-height:34px;cursor:pointer}
+#bleAutoRow[hidden]{display:none}
+#bleAuto{width:17px;height:17px;accent-color:var(--purple);margin:0}
+.smart .blealg{scrollbar-width:thin}
+.smart .bleactions .light{font-size:13px}
+.smart .bleview canvas{touch-action:none}
+@media(max-width:700px){
+ #bleSteps:not([hidden]){font-size:12px;gap:6px;margin:6px 0 10px}
+ #bleSteps span{gap:4px}
+ #bleSteps span+span:before{width:clamp(8px,4vw,22px);margin-right:2px}
+ #bleSteps i{width:19px;height:19px;font-size:11px}
+ #bleTime.inspecting{font-size:32px}
+ .bletrack{margin-top:6px}
+ .smart .bleprompt small{font-size:12px}
+ .smart .bleaverages{margin-top:10px}
+}
+@media(max-width:350px){#bleSteps span+span:before{display:none}}
+@media(max-height:495px) and (orientation:landscape) and (min-width:540px){
+ .smart.bleactive .blegrid{grid-template-columns:1fr 1.07fr;gap:12px}
+ .smart.bleactive #bleCanvas{height:128px}
+ .smart.bleactive #bleConnection,.smart.bleactive #bleTools,.smart.bleactive #bleMode,.smart.bleactive .bleaverages{display:none}
+}
+.smart small.mixlabel{margin-top:9px}
